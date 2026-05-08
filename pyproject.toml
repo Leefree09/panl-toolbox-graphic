@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "panl-toolbox-graphic"
+version = "0.1.0"
+description = "PANL Toolbox Graphic - desktop GUI for converting comics to .panl files."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "Apache-2.0"}
+authors = [
+    {name = "PANL Format contributors"},
+]
+keywords = ["panl", "comic", "gui", "converter", "tkinter"]
+classifiers = [
+    "Environment :: X11 Applications",
+    "Environment :: Win32 (MS Windows)",
+    "Environment :: MacOS X",
+    "Intended Audience :: End Users/Desktop",
+    "Topic :: Multimedia :: Graphics",
+    "Programming Language :: Python :: 3",
+]
+
+# The GUI shells out to the public PANL Toolbox Terminal CLI; it
+# does not duplicate converter logic. The CLI is the engine.
+dependencies = [
+    "panl-toolbox-terminal >= 1.0.0",
+]
+
+[project.optional-dependencies]
+# tkinterdnd2 enables OS-native drag-and-drop on top of Tkinter.
+# It is optional - the GUI degrades to "Add Files..." when missing.
+dnd = [
+    "tkinterdnd2 >= 0.3.0",
+]
+test = [
+    "pytest >= 7",
+]
+
+[project.scripts]
+panl-graphic = "panl_toolbox_graphic.__main__:main"
+panl-toolbox-graphic = "panl_toolbox_graphic.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

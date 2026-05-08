@@ -1,0 +1,58 @@
+{
+  "tool": "PANL Toolbox Graphic",
+  "tool_version": "0.1.0",
+  "generated_at": "20260507-160307",
+  "meta": {
+    "input_root": "C:\\projects\\panl-toolbox-graphic\\_smoke\\batch_work\\Input Library",
+    "output_root": "C:\\projects\\panl-toolbox-graphic\\_smoke\\batch_work\\PANL Library",
+    "profile": "recommended"
+  },
+  "summary": {
+    "total": 2,
+    "complete": 2,
+    "warning": 0,
+    "failed": 0,
+    "skipped": 0,
+    "bytes_input": 55798936
+  },
+  "jobs": [
+    {
+      "job_id": "38ad68c8f286",
+      "input_path": "C:\\projects\\panl-toolbox-graphic\\_smoke\\batch_work\\Input Library\\DC\\Batman\\Hush\\Batman.cbz",
+      "output_path": "C:\\projects\\panl-toolbox-graphic\\_smoke\\batch_work\\PANL Library\\DC\\Batman\\Hush\\Batman.panl",
+      "relative_path": "DC\\Batman\\Hush\\Batman.cbz",
+      "profile": "recommended",
+      "state": "complete",
+      "error": "",
+      "result": {
+        "input_size": "C:\\projects\\panl-toolbox-graphic\\_smoke\\batch_work\\Input Library\\DC\\Batman\\Hush\\Batman.cbz 26.61 MB",
+        "output_size": "C:\\projects\\panl-toolbox-graphic\\_smoke\\batch_work\\PANL Library\\DC\\Batman\\Hush\\Batman.panl.tmp 11.11 MB",
+        "saved_pct": "58.2%",
+        "pages": "23",
+        "tiles": "552",
+        "elapsed": "19.6s",
+        "audit": "",
+        "validation": "ok"
+      }
+    },
+    {
+      "job_id": "801418b73529",
+      "input_path": "C:\\projects\\panl-toolbox-graphic\\_smoke\\batch_work\\Input Library\\Marvel\\Hawkeye\\Hawkeye 001.cbz",
+      "output_path": "C:\\projects\\panl-toolbox-graphic\\_smoke\\batch_work\\PANL Library\\Marvel\\Hawkeye\\Hawkeye 001.panl",
+      "relative_path": "Marvel\\Hawkeye\\Hawkeye 001.cbz",
+      "profile": "recommended",
+      "state": "complete",
+      "error": "",
+      "result": {
+        "input_size": "C:\\projects\\panl-toolbox-graphic\\_smoke\\batch_work\\Input Library\\Marvel\\Hawkeye\\Hawkeye 001.cbz 26.61 MB",
+        "output_size": "C:\\projects\\panl-toolbox-graphic\\_smoke\\batch_work\\PANL Library\\Marvel\\Hawkeye\\Hawkeye 001.panl.tmp 11.11 MB",
+        "saved_pct": "58.2%",
+        "pages": "23",
+        "tiles": "552",
+        "elapsed": "18.4s",
+        "audit": "",
+        "validation": "ok"
+      }
+    }
+  ]
+}
